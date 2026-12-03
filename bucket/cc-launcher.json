@@ -1,12 +1,12 @@
 {
-    "version": "0.25.0",
+    "version": "0.26.1",
     "description": "Terminal launcher for Claude Code with provider switching and permission mode selection",
     "homepage": "https://github.com/wzx-xle/cc-launcher",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wzx-xle/cc-launcher/releases/download/v0.25.0/cc-launcher-windows-amd64.zip",
-            "hash": "c8054d4f12cd6180f80e923a0e2707b6613337dea658871c4d905c2ccce162d7",
+            "url": "https://github.com/wzx-xle/cc-launcher/releases/download/v0.26.1/cc-launcher-windows-amd64.zip",
+            "hash": "d5a989efdb1955fcf3d084d0c4ccbb160cff50cd99f2d3d78d34fb8c497a5681",
             "bin": ["ccl.cmd"]
         }
     },

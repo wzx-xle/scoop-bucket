@@ -9,12 +9,5 @@
             "hash": "1d5adf560590afe5f9fa6c296bd1e0e97673b2d7d4f7ab42055a34fd942c6ccb",
             "bin": ["ccl.cmd"]
         }
-    },
-    "pre_uninstall": [
-        "Write-Host '[cc-launcher] scoop uninstall hook: stopping processes that hold the app directory'",
-        "try { ccl serve --stop } catch { }",
-        "$d = $null; try { $d = (appdir 'cc-launcher') } catch { }",
-        "if ($d) { Get-Process -ErrorAction SilentlyContinue | Where-Object { $_.Path -like \"$d*\" } | Stop-Process -Force -ErrorAction SilentlyContinue }",
-        "Start-Sleep -Milliseconds 500"
-    ]
+    }
 }
